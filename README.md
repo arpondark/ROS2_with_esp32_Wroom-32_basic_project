@@ -1,10 +1,17 @@
 # ESP32 + ROS2 + Web Control System
 
-**Author:** MD SHAZAN MAHMUD ARPON
+## Author:** MD SHAZAN MAHMUD ARPON
+ ## Web Dashboard 
+![Screenshot](.images/ss.png)
+## Esp32 Wroom-32
+![Image 1](.images/IMG20251118020938.jpg)
+## Terminal outputs
+![Image 2](.images/IMG20251118015915.jpg)
+![Image 3](.images/IMG20251118015925.jpg)
+![Image 4](.images/IMG20251118020945.jpg)
+
 
 A complete IoT system that integrates ESP32 microcontroller with ROS2 (Robot Operating System 2) and a web-based control interface. This project enables wireless control of an LED and real-time monitoring of DHT11 temperature and humidity sensor data through a unified network architecture.
-
-## 📋 Overview
 
 This project consists of three main components:
 
@@ -179,6 +186,7 @@ ros2_ws/
 ## 🎮 Usage
 
 ### Web Dashboard
+
 - **LED Control:** Click "Turn ON" or "Turn OFF" buttons to control the ESP32 LED
 - **Sensor Data:** Temperature and humidity readings update automatically every 2 seconds
 
@@ -216,6 +224,8 @@ VCC   →  3.3V
 Data  →  GPIO 4
 GND   →  GND
 ```
+
+**Note:** Add a 4.7kΩ pull-up resistor between DHT11 Data pin and VCC for reliable operation.
 
 ## ⚙️ Configuration
 
